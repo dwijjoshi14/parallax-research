@@ -110,3 +110,46 @@ a {
   color: var(--color-navy);
   text-decoration: underline;
 }
+
+/* Market data tables inside archived newsletter issues */
+.prose-parallax table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.prose-parallax thead th {
+  text-align: left;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  border-bottom: 1px solid var(--color-line);
+  padding: 0.5em 0.75em 0.5em 0;
+}
+.prose-parallax thead th:last-child,
+.prose-parallax tbody td:last-child {
+  text-align: right;
+  padding-right: 0;
+}
+.prose-parallax tbody td {
+  padding: 0.55em 0.75em 0.55em 0;
+  border-bottom: 1px solid var(--color-line);
+}
+.prose-parallax tbody tr:last-child td {
+  border-bottom: none;
+}
+.prose-parallax .data-note {
+  margin-top: 0.5em !important;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  font-style: normal;
+}
+.num-up {
+  color: #15803d;
+  font-weight: 600;
+}
+.num-down {
+  color: #b91c1c;
+  font-weight: 600;
+}
