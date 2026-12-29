@@ -1,6 +1,6 @@
 # Parallax Research Group
 
-Independent research on markets, economics and technology, published as the Parallax Morning Brief. Built with Next.js (App Router), TypeScript, Tailwind CSS v4 and Supabase, with MDX issues and Resend for the newsletter confirmation email.
+Independent research on markets, economics and technology, published as the Parallax Morning Brief. The archive in this repo currently holds three issues, from September 2026. Built with Next.js (App Router), TypeScript, Tailwind CSS v4 and Supabase, with MDX issues and Resend for the newsletter confirmation email.
 
 ## Live site
 
@@ -8,10 +8,10 @@ Independent research on markets, economics and technology, published as the Para
 
 **Open the live site:** https://www.parallaxresearchgroup.ca/
 
-- **What is real:** the production site on Vercel, including the daily brief, archive, individual issue pages, contact page and the newsletter signup.
+- **What is real:** the production site on Vercel, including the brief, archive, individual issue pages, contact page and the newsletter signup.
 - **What is simulated:** nothing. This is the live publication; no simulator or demo build is involved.
 - **How to run locally:** see Running locally below. The site needs Supabase and Resend keys for the newsletter endpoints; the issue pages render without them.
-- **My role:** cofounder and technology desk. I built the site and run the technology coverage.
+- **My role:** Technical Lead, and a cofounder of the group. I built the site and run the technology coverage.
 
 Story page: https://dwijjoshi14.github.io/#/work/parallax-research · Portfolio: https://dwijjoshi14.github.io/
 
@@ -100,7 +100,7 @@ GitHub Pages serves static files only, and the newsletter routes need a server, 
 - **Cofounder photos** (`app/about/page.tsx`): the page uses monogram avatars. The third cofounder is listed as Stealth until that person is ready to be named.
 - **Contact details**: the contact page and footer use the live group email and LinkedIn URL.
 - **Newsletter**: the form is wired to Supabase and Resend with double opt in and token based unsubscribe.
-- **Metadata URL** (`app/layout.tsx`): the `SITE_URL` constant is set to `https://parallaxresearch.group`. Update it to the deployed domain so social preview images resolve correctly.
+- **Metadata URL** (`app/layout.tsx`): `SITE_URL` points at the deployed domain, `https://www.parallaxresearchgroup.ca`, so social preview images resolve. It previously pointed at a domain that does not resolve.
 
 ## Project structure
 

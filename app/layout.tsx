@@ -7,7 +7,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
-const SITE_URL = "https://parallaxresearch.group";
+const SITE_URL = "https://www.parallaxresearchgroup.ca";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
