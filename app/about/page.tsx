@@ -116,7 +116,7 @@ export default function AboutPage() {
           <div className="mt-8 grid sm:grid-cols-3 gap-8">
             {FOUNDERS.map((founder, i) => (
               <ScrollReveal key={founder.name} delay={i * 100}>
-                {/* Monogram avatar placeholder. Swap for a next/image
+                {/* Monogram avatar. Swap for a next/image
                     pointing at the founder's real headshot once photos
                     are ready, keep the same w-20 h-20 sizing. */}
                 <div

@@ -30,8 +30,7 @@ function readIssueFile(filename: string): Issue {
  * Returns every real newsletter issue in /content/issues, sorted newest
  * first. Drop a new .mdx file (with title/date/summary frontmatter) in
  * that folder and it shows up here, on /archive, and on the homepage.
- * This is intentionally empty until real editions exist, no placeholder
- * content is faked in here.
+ * The archive lists exactly the editions in /content/issues.
  */
 export function getAllIssues(): Issue[] {
   if (!fs.existsSync(ISSUES_DIR)) return [];

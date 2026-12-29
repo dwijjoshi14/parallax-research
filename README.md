@@ -8,8 +8,7 @@ Independent research on markets, economics and technology, published as the Para
 
 **Open the live site:** https://www.parallaxresearchgroup.ca/
 
-- **What is real:** the production site on Vercel, including the brief, archive, individual issue pages, contact page and the newsletter signup.
-- **What is simulated:** nothing. This is the live publication; no simulator or demo build is involved.
+- **In production:** the site on Vercel, including the brief, archive, individual issue pages, contact page and the newsletter signup.
 - **How to run locally:** see Running locally below. The site needs Supabase and Resend keys for the newsletter endpoints; the issue pages render without them.
 - **My role:** Technical Lead, and a cofounder of the group. I built the site and run the technology coverage.
 
