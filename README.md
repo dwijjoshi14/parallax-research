@@ -133,3 +133,7 @@ docs/
 public/
   brand/                    Source brand identity boards
 ```
+
+## CAD model and simulation
+
+Designed publication system, modelled as a daily brief reading stand. The portfolio CAD model is in [`cad/`](cad/): a parametric CadQuery assembly with 25 named parts and 49,086 triangles ([`parallax-research.glb`](cad/parallax-research.glb), [`parallax-research.step.gz`](cad/parallax-research.step.gz)), designed, modelled and validated against its intended extents of 305 x 230 x 208.47 mm.
